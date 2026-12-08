@@ -1,0 +1,10 @@
+{
+  "name": "raktsetu",
+  "private": true,
+  "description": "RaktSetu: verified blood donor network for Mandya district (website + API in one service)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install --omit=dev",
+    "start": "npm --prefix server start"
+  }
+}

@@ -1,0 +1,7 @@
+# Keep these out of the Docker build: Windows-installed libraries break Linux
+# servers, and .env holds secrets (docker-compose.yml passes the settings instead).
+**/node_modules
+**/dist
+**/.env
+**/*.zip
+.git
